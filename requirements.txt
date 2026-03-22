@@ -1,0 +1,10 @@
+gradio
+langchain
+langchain-community
+langchain-huggingface
+sentence-transformers
+pypdf
+torch
+transformers
+huggingface-hub
+chromadb
